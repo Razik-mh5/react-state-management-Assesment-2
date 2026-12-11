@@ -1,0 +1,32 @@
+.context-page {
+  max-width: 500px;
+  margin: 30px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.context-page h2 {
+  color: #2563eb;
+}
+
+.context-profile {
+  background: #eff6ff;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.context-profile h3 {
+  color: #1e40af;
+}
+
+.context-profile button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}

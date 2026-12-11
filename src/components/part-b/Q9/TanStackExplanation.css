@@ -1,0 +1,43 @@
+.q9-card {
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.q9-card h2 {
+  color: #2563eb;
+  text-align: center;
+}
+
+.q9-question {
+  color: #475569;
+  text-align: center;
+}
+
+.q9-section {
+  background: #f1f5f9;
+  padding: 15px;
+  margin-top: 15px;
+  border-radius: 8px;
+}
+
+.q9-section h3 {
+  color: #2563eb;
+}
+
+.q9-section p,
+.q9-section li {
+  color: #475569;
+  line-height: 1.6;
+}
+
+.q9-answer {
+  background: #eff6ff;
+  padding: 15px;
+  margin-top: 20px;
+  border-radius: 8px;
+  color: #1e40af;
+}
