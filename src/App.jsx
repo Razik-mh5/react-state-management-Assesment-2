@@ -13,7 +13,7 @@ function App() {
 
       <header className="app-header">
         <h1>React State Management</h1>
-        <p>Intern Assessment - Part B</p>
+        <p>Intern Assessment 2 - Part B </p>
       </header>
 
       <main>
